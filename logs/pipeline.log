@@ -1,0 +1,180 @@
+2026-12-20 01:54:54 | INFO | pipeline | PIPELINE_START day=2026-11-03
+2026-12-20 01:54:54 | INFO | extract | REQUEST_SENT day=2026-11-03 page=1 attempt=1
+2026-12-20 01:54:56 | INFO | extract | RESPONSE_OK day=2026-11-03 page=1 status=200
+2026-12-20 01:54:56 | INFO | extract | REQUEST_SENT day=2026-11-03 page=2 attempt=1
+2026-12-20 01:54:58 | INFO | extract | RESPONSE_OK day=2026-11-03 page=2 status=200
+2026-12-20 01:54:58 | INFO | extract | REQUEST_SENT day=2026-11-03 page=3 attempt=1
+2026-12-20 01:55:00 | INFO | extract | RESPONSE_OK day=2026-11-03 page=3 status=200
+2026-12-20 01:55:00 | INFO | extract | REQUEST_SENT day=2026-11-03 page=4 attempt=1
+2026-12-20 01:55:02 | INFO | extract | RESPONSE_OK day=2026-11-03 page=4 status=200
+2026-12-20 01:55:02 | INFO | extract | REQUEST_SENT day=2026-11-03 page=5 attempt=1
+2026-12-20 01:55:04 | INFO | extract | RESPONSE_OK day=2026-11-03 page=5 status=200
+2026-12-20 01:55:04 | INFO | extract | PAGINATION_END day=2026-11-03 last_partial_page=5
+2026-12-20 01:55:04 | INFO | extract | EXTRACT_COMPLETE day=2026-11-03 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-03
+2026-12-20 01:55:04 | INFO | transform | SILVER_WRITTEN day=2026-11-03 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-03\readings.parquet
+2026-12-20 01:55:05 | INFO | transform | GOLD_TRANSFORMED day=2026-11-03 groups=4
+2026-12-20 01:55:05 | INFO | load | LOAD_UPSERT day=2026-11-03 upserted=4 count_before=0 count_after=4 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 01:55:05 | INFO | pipeline | PIPELINE_END day=2026-11-03
+2026-12-20 01:55:07 | INFO | pipeline | PIPELINE_START day=2026-11-03
+2026-12-20 01:55:07 | INFO | extract | REQUEST_SENT day=2026-11-03 page=1 attempt=1
+2026-12-20 01:55:09 | INFO | extract | RESPONSE_OK day=2026-11-03 page=1 status=200
+2026-12-20 01:55:09 | INFO | extract | REQUEST_SENT day=2026-11-03 page=2 attempt=1
+2026-12-20 01:55:11 | INFO | extract | RESPONSE_OK day=2026-11-03 page=2 status=200
+2026-12-20 01:55:11 | INFO | extract | REQUEST_SENT day=2026-11-03 page=3 attempt=1
+2026-12-20 01:55:13 | INFO | extract | RESPONSE_OK day=2026-11-03 page=3 status=200
+2026-12-20 01:55:13 | INFO | extract | REQUEST_SENT day=2026-11-03 page=4 attempt=1
+2026-12-20 01:55:16 | WARNING | extract | HTTP_429 day=2026-11-03 page=4 attempt=1 retry_after=2 wait_sec=2.497
+2026-12-20 01:55:16 | INFO | extract | RETRY_SLEEP day=2026-11-03 page=4 sleep_sec=2.497
+2026-12-20 01:55:18 | INFO | extract | REQUEST_SENT day=2026-11-03 page=4 attempt=2
+2026-12-20 01:55:20 | INFO | extract | RESPONSE_OK day=2026-11-03 page=4 status=200
+2026-12-20 01:55:20 | INFO | extract | REQUEST_SENT day=2026-11-03 page=5 attempt=1
+2026-12-20 01:55:22 | INFO | extract | RESPONSE_OK day=2026-11-03 page=5 status=200
+2026-12-20 01:55:22 | INFO | extract | PAGINATION_END day=2026-11-03 last_partial_page=5
+2026-12-20 01:55:22 | INFO | extract | EXTRACT_COMPLETE day=2026-11-03 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-03
+2026-12-20 01:55:22 | INFO | transform | SILVER_WRITTEN day=2026-11-03 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-03\readings.parquet
+2026-12-20 01:55:22 | INFO | transform | GOLD_TRANSFORMED day=2026-11-03 groups=4
+2026-12-20 01:55:22 | INFO | load | LOAD_UPSERT day=2026-11-03 upserted=4 count_before=4 count_after=4 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 01:55:22 | INFO | pipeline | PIPELINE_END day=2026-11-03
+2026-12-20 02:02:22 | INFO | pipeline | PIPELINE_START day=2026-11-01
+2026-12-20 02:02:22 | INFO | extract | REQUEST_SENT day=2026-11-01 page=1 attempt=1
+2026-12-20 02:02:24 | INFO | extract | RESPONSE_OK day=2026-11-01 page=1 status=200
+2026-12-20 02:02:24 | INFO | extract | REQUEST_SENT day=2026-11-01 page=2 attempt=1
+2026-12-20 02:02:26 | INFO | extract | RESPONSE_OK day=2026-11-01 page=2 status=200
+2026-12-20 02:02:26 | INFO | extract | REQUEST_SENT day=2026-11-01 page=3 attempt=1
+2026-12-20 02:02:28 | INFO | extract | RESPONSE_OK day=2026-11-01 page=3 status=200
+2026-12-20 02:02:28 | INFO | extract | REQUEST_SENT day=2026-11-01 page=4 attempt=1
+2026-12-20 02:02:30 | INFO | extract | RESPONSE_OK day=2026-11-01 page=4 status=200
+2026-12-20 02:02:30 | INFO | extract | REQUEST_SENT day=2026-11-01 page=5 attempt=1
+2026-12-20 02:02:32 | WARNING | extract | HTTP_503 day=2026-11-01 page=5 attempt=1 wait_sec=0.946
+2026-12-20 02:02:32 | INFO | extract | RETRY_SLEEP day=2026-11-01 page=5 sleep_sec=0.946
+2026-12-20 02:02:33 | INFO | extract | REQUEST_SENT day=2026-11-01 page=5 attempt=2
+2026-12-20 02:02:35 | INFO | extract | RESPONSE_OK day=2026-11-01 page=5 status=200
+2026-12-20 02:02:35 | INFO | extract | PAGINATION_END day=2026-11-01 last_partial_page=5
+2026-12-20 02:02:35 | INFO | extract | EXTRACT_COMPLETE day=2026-11-01 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-01
+2026-12-20 02:02:35 | INFO | transform | SILVER_WRITTEN day=2026-11-01 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-01\readings.parquet
+2026-12-20 02:02:35 | INFO | transform | GOLD_TRANSFORMED day=2026-11-01 groups=4
+2026-12-20 02:02:35 | INFO | load | LOAD_UPSERT day=2026-11-01 upserted=4 count_before=4 count_after=8 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 02:02:35 | INFO | pipeline | PIPELINE_END day=2026-11-01
+2026-12-20 02:02:35 | INFO | pipeline | PIPELINE_START day=2026-11-02
+2026-12-20 02:02:35 | INFO | extract | REQUEST_SENT day=2026-11-02 page=1 attempt=1
+2026-12-20 02:02:37 | INFO | extract | RESPONSE_OK day=2026-11-02 page=1 status=200
+2026-12-20 02:02:37 | INFO | extract | REQUEST_SENT day=2026-11-02 page=2 attempt=1
+2026-12-20 02:02:39 | WARNING | extract | HTTP_503 day=2026-11-02 page=2 attempt=1 wait_sec=0.507
+2026-12-20 02:02:39 | INFO | extract | RETRY_SLEEP day=2026-11-02 page=2 sleep_sec=0.507
+2026-12-20 02:02:40 | INFO | extract | REQUEST_SENT day=2026-11-02 page=2 attempt=2
+2026-12-20 02:02:42 | WARNING | extract | HTTP_503 day=2026-11-02 page=2 attempt=2 wait_sec=1.644
+2026-12-20 02:02:42 | INFO | extract | RETRY_SLEEP day=2026-11-02 page=2 sleep_sec=1.644
+2026-12-20 02:02:43 | INFO | extract | REQUEST_SENT day=2026-11-02 page=2 attempt=3
+2026-12-20 02:02:45 | INFO | extract | RESPONSE_OK day=2026-11-02 page=2 status=200
+2026-12-20 02:02:45 | INFO | extract | REQUEST_SENT day=2026-11-02 page=3 attempt=1
+2026-12-20 02:02:48 | INFO | extract | RESPONSE_OK day=2026-11-02 page=3 status=200
+2026-12-20 02:02:48 | INFO | extract | REQUEST_SENT day=2026-11-02 page=4 attempt=1
+2026-12-20 02:02:50 | WARNING | extract | HTTP_503 day=2026-11-02 page=4 attempt=1 wait_sec=0.916
+2026-12-20 02:02:50 | INFO | extract | RETRY_SLEEP day=2026-11-02 page=4 sleep_sec=0.916
+2026-12-20 02:02:51 | INFO | extract | REQUEST_SENT day=2026-11-02 page=4 attempt=2
+2026-12-20 02:02:53 | INFO | extract | RESPONSE_OK day=2026-11-02 page=4 status=200
+2026-12-20 02:02:53 | INFO | extract | REQUEST_SENT day=2026-11-02 page=5 attempt=1
+2026-12-20 02:02:55 | INFO | extract | RESPONSE_OK day=2026-11-02 page=5 status=200
+2026-12-20 02:02:55 | INFO | extract | PAGINATION_END day=2026-11-02 last_partial_page=5
+2026-12-20 02:02:55 | INFO | extract | EXTRACT_COMPLETE day=2026-11-02 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-02
+2026-12-20 02:02:55 | INFO | transform | SILVER_WRITTEN day=2026-11-02 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-02\readings.parquet
+2026-12-20 02:02:55 | INFO | transform | GOLD_TRANSFORMED day=2026-11-02 groups=4
+2026-12-20 02:02:55 | INFO | load | LOAD_UPSERT day=2026-11-02 upserted=4 count_before=8 count_after=12 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 02:02:55 | INFO | pipeline | PIPELINE_END day=2026-11-02
+2026-12-20 02:02:55 | INFO | pipeline | PIPELINE_START day=2026-11-03
+2026-12-20 02:02:55 | INFO | extract | REQUEST_SENT day=2026-11-03 page=1 attempt=1
+2026-12-20 02:02:57 | INFO | extract | RESPONSE_OK day=2026-11-03 page=1 status=200
+2026-12-20 02:02:57 | INFO | extract | REQUEST_SENT day=2026-11-03 page=2 attempt=1
+2026-12-20 02:02:59 | INFO | extract | RESPONSE_OK day=2026-11-03 page=2 status=200
+2026-12-20 02:02:59 | INFO | extract | REQUEST_SENT day=2026-11-03 page=3 attempt=1
+2026-12-20 02:03:01 | INFO | extract | RESPONSE_OK day=2026-11-03 page=3 status=200
+2026-12-20 02:03:01 | INFO | extract | REQUEST_SENT day=2026-11-03 page=4 attempt=1
+2026-12-20 02:03:03 | INFO | extract | RESPONSE_OK day=2026-11-03 page=4 status=200
+2026-12-20 02:03:03 | INFO | extract | REQUEST_SENT day=2026-11-03 page=5 attempt=1
+2026-12-20 02:03:05 | INFO | extract | RESPONSE_OK day=2026-11-03 page=5 status=200
+2026-12-20 02:03:05 | INFO | extract | PAGINATION_END day=2026-11-03 last_partial_page=5
+2026-12-20 02:03:05 | INFO | extract | EXTRACT_COMPLETE day=2026-11-03 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-03
+2026-12-20 02:03:05 | INFO | transform | SILVER_WRITTEN day=2026-11-03 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-03\readings.parquet
+2026-12-20 02:03:05 | INFO | transform | GOLD_TRANSFORMED day=2026-11-03 groups=4
+2026-12-20 02:03:05 | INFO | load | LOAD_UPSERT day=2026-11-03 upserted=4 count_before=12 count_after=12 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 02:03:05 | INFO | pipeline | PIPELINE_END day=2026-11-03
+2026-12-20 02:03:05 | INFO | pipeline | PIPELINE_START day=2026-11-04
+2026-12-20 02:03:05 | INFO | extract | REQUEST_SENT day=2026-11-04 page=1 attempt=1
+2026-12-20 02:03:08 | INFO | extract | RESPONSE_OK day=2026-11-04 page=1 status=200
+2026-12-20 02:03:08 | INFO | extract | REQUEST_SENT day=2026-11-04 page=2 attempt=1
+2026-12-20 02:03:10 | INFO | extract | RESPONSE_OK day=2026-11-04 page=2 status=200
+2026-12-20 02:03:10 | INFO | extract | REQUEST_SENT day=2026-11-04 page=3 attempt=1
+2026-12-20 02:03:12 | INFO | extract | RESPONSE_OK day=2026-11-04 page=3 status=200
+2026-12-20 02:03:12 | INFO | extract | REQUEST_SENT day=2026-11-04 page=4 attempt=1
+2026-12-20 02:03:14 | INFO | extract | RESPONSE_OK day=2026-11-04 page=4 status=200
+2026-12-20 02:03:14 | INFO | extract | REQUEST_SENT day=2026-11-04 page=5 attempt=1
+2026-12-20 02:03:16 | WARNING | extract | HTTP_429 day=2026-11-04 page=5 attempt=1 retry_after=2 wait_sec=2.178
+2026-12-20 02:03:16 | INFO | extract | RETRY_SLEEP day=2026-11-04 page=5 sleep_sec=2.178
+2026-12-20 02:03:18 | INFO | extract | REQUEST_SENT day=2026-11-04 page=5 attempt=2
+2026-12-20 02:03:20 | INFO | extract | RESPONSE_OK day=2026-11-04 page=5 status=200
+2026-12-20 02:03:20 | INFO | extract | PAGINATION_END day=2026-11-04 last_partial_page=5
+2026-12-20 02:03:20 | INFO | extract | EXTRACT_COMPLETE day=2026-11-04 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-04
+2026-12-20 02:03:20 | INFO | transform | SILVER_WRITTEN day=2026-11-04 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-04\readings.parquet
+2026-12-20 02:03:20 | INFO | transform | GOLD_TRANSFORMED day=2026-11-04 groups=4
+2026-12-20 02:03:20 | INFO | load | LOAD_UPSERT day=2026-11-04 upserted=4 count_before=12 count_after=16 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 02:03:20 | INFO | pipeline | PIPELINE_END day=2026-11-04
+2026-12-20 02:03:20 | INFO | pipeline | PIPELINE_START day=2026-11-05
+2026-12-20 02:03:20 | INFO | extract | REQUEST_SENT day=2026-11-05 page=1 attempt=1
+2026-12-20 02:03:22 | INFO | extract | RESPONSE_OK day=2026-11-05 page=1 status=200
+2026-12-20 02:03:22 | INFO | extract | REQUEST_SENT day=2026-11-05 page=2 attempt=1
+2026-12-20 02:03:24 | INFO | extract | RESPONSE_OK day=2026-11-05 page=2 status=200
+2026-12-20 02:03:24 | INFO | extract | REQUEST_SENT day=2026-11-05 page=3 attempt=1
+2026-12-20 02:03:26 | INFO | extract | RESPONSE_OK day=2026-11-05 page=3 status=200
+2026-12-20 02:03:26 | INFO | extract | REQUEST_SENT day=2026-11-05 page=4 attempt=1
+2026-12-20 02:03:28 | INFO | extract | RESPONSE_OK day=2026-11-05 page=4 status=200
+2026-12-20 02:03:28 | INFO | extract | REQUEST_SENT day=2026-11-05 page=5 attempt=1
+2026-12-20 02:03:30 | INFO | extract | RESPONSE_OK day=2026-11-05 page=5 status=200
+2026-12-20 02:03:30 | INFO | extract | PAGINATION_END day=2026-11-05 last_partial_page=5
+2026-12-20 02:03:30 | INFO | extract | EXTRACT_COMPLETE day=2026-11-05 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-05
+2026-12-20 02:03:30 | INFO | transform | SILVER_WRITTEN day=2026-11-05 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-05\readings.parquet
+2026-12-20 02:03:30 | INFO | transform | GOLD_TRANSFORMED day=2026-11-05 groups=4
+2026-12-20 02:03:30 | INFO | load | LOAD_UPSERT day=2026-11-05 upserted=4 count_before=16 count_after=20 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 02:03:30 | INFO | pipeline | PIPELINE_END day=2026-11-05
+2026-12-20 02:03:30 | INFO | pipeline | PIPELINE_START day=2026-11-06
+2026-12-20 02:03:30 | INFO | extract | REQUEST_SENT day=2026-11-06 page=1 attempt=1
+2026-12-20 02:03:33 | INFO | extract | RESPONSE_OK day=2026-11-06 page=1 status=200
+2026-12-20 02:03:33 | INFO | extract | REQUEST_SENT day=2026-11-06 page=2 attempt=1
+2026-12-20 02:03:35 | INFO | extract | RESPONSE_OK day=2026-11-06 page=2 status=200
+2026-12-20 02:03:35 | INFO | extract | REQUEST_SENT day=2026-11-06 page=3 attempt=1
+2026-12-20 02:03:37 | INFO | extract | RESPONSE_OK day=2026-11-06 page=3 status=200
+2026-12-20 02:03:37 | INFO | extract | REQUEST_SENT day=2026-11-06 page=4 attempt=1
+2026-12-20 02:03:39 | WARNING | extract | HTTP_429 day=2026-11-06 page=4 attempt=1 retry_after=2 wait_sec=2.457
+2026-12-20 02:03:39 | INFO | extract | RETRY_SLEEP day=2026-11-06 page=4 sleep_sec=2.457
+2026-12-20 02:03:41 | INFO | extract | REQUEST_SENT day=2026-11-06 page=4 attempt=2
+2026-12-20 02:03:43 | INFO | extract | RESPONSE_OK day=2026-11-06 page=4 status=200
+2026-12-20 02:03:43 | INFO | extract | REQUEST_SENT day=2026-11-06 page=5 attempt=1
+2026-12-20 02:03:45 | INFO | extract | RESPONSE_OK day=2026-11-06 page=5 status=200
+2026-12-20 02:03:45 | INFO | extract | PAGINATION_END day=2026-11-06 last_partial_page=5
+2026-12-20 02:03:45 | INFO | extract | EXTRACT_COMPLETE day=2026-11-06 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-06
+2026-12-20 02:03:45 | INFO | transform | SILVER_WRITTEN day=2026-11-06 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-06\readings.parquet
+2026-12-20 02:03:45 | INFO | transform | GOLD_TRANSFORMED day=2026-11-06 groups=4
+2026-12-20 02:03:45 | INFO | load | LOAD_UPSERT day=2026-11-06 upserted=4 count_before=20 count_after=24 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 02:03:45 | INFO | pipeline | PIPELINE_END day=2026-11-06
+2026-12-20 02:03:45 | INFO | pipeline | PIPELINE_START day=2026-11-07
+2026-12-20 02:03:45 | INFO | extract | REQUEST_SENT day=2026-11-07 page=1 attempt=1
+2026-12-20 02:03:47 | INFO | extract | RESPONSE_OK day=2026-11-07 page=1 status=200
+2026-12-20 02:03:47 | INFO | extract | REQUEST_SENT day=2026-11-07 page=2 attempt=1
+2026-12-20 02:03:50 | INFO | extract | RESPONSE_OK day=2026-11-07 page=2 status=200
+2026-12-20 02:03:50 | INFO | extract | REQUEST_SENT day=2026-11-07 page=3 attempt=1
+2026-12-20 02:03:52 | WARNING | extract | HTTP_503 day=2026-11-07 page=3 attempt=1 wait_sec=0.887
+2026-12-20 02:03:52 | INFO | extract | RETRY_SLEEP day=2026-11-07 page=3 sleep_sec=0.887
+2026-12-20 02:03:52 | INFO | extract | REQUEST_SENT day=2026-11-07 page=3 attempt=2
+2026-12-20 02:03:55 | WARNING | extract | HTTP_503 day=2026-11-07 page=3 attempt=2 wait_sec=1.244
+2026-12-20 02:03:55 | INFO | extract | RETRY_SLEEP day=2026-11-07 page=3 sleep_sec=1.244
+2026-12-20 02:03:56 | INFO | extract | REQUEST_SENT day=2026-11-07 page=3 attempt=3
+2026-12-20 02:03:58 | INFO | extract | RESPONSE_OK day=2026-11-07 page=3 status=200
+2026-12-20 02:03:58 | INFO | extract | REQUEST_SENT day=2026-11-07 page=4 attempt=1
+2026-12-20 02:04:00 | INFO | extract | RESPONSE_OK day=2026-11-07 page=4 status=200
+2026-12-20 02:04:00 | INFO | extract | REQUEST_SENT day=2026-11-07 page=5 attempt=1
+2026-12-20 02:04:02 | INFO | extract | RESPONSE_OK day=2026-11-07 page=5 status=200
+2026-12-20 02:04:02 | INFO | extract | PAGINATION_END day=2026-11-07 last_partial_page=5
+2026-12-20 02:04:02 | INFO | extract | EXTRACT_COMPLETE day=2026-11-07 pages=5 records=96 path=C:\Users\efend\de-w4-2026201145\data\bronze\2026-11-07
+2026-12-20 02:04:02 | INFO | transform | SILVER_WRITTEN day=2026-11-07 rows=96 path=C:\Users\efend\de-w4-2026201145\data\silver\day=2026-11-07\readings.parquet
+2026-12-20 02:04:02 | INFO | transform | GOLD_TRANSFORMED day=2026-11-07 groups=4
+2026-12-20 02:04:02 | INFO | load | LOAD_UPSERT day=2026-11-07 upserted=4 count_before=24 count_after=28 db=C:\Users\efend\de-w4-2026201145\data\gold\readings.db
+2026-12-20 02:04:02 | INFO | pipeline | PIPELINE_END day=2026-11-07
